@@ -2,6 +2,11 @@
 
 Minimal neovim setup for ethereum smart contract auditing based on the real experience. What you need? Excellent code navigation, rich highlighting, and kanagawa theme.
 
+<img width="1044" height="565" alt="image" src="https://github.com/user-attachments/assets/8d1b90f7-f05e-4214-90bb-b35751ee4ddb" />
+
+<img width="1385" height="677" alt="image" src="https://github.com/user-attachments/assets/d2ea0ed4-4d5b-43e3-a4a8-5900069742c7" />
+
+
 ## Structure
 
 ```
